@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primer sitio con Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1 class="text-center text-primary">¡Mi primer Bootstrap!</h1>
+    <div class="container my-5">
+    
+        <div class="container">
+            <div class="row">
+                <div class="col bg-primary text-white">Columna 1</div>
+                <div class="col bg-success text-white">Columna 2</div>
+                <div class="col bg-danger text-white">Columna 3</div>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="container">
+            <div class="row">
+                <div class="col bg-primary text-white p-3">Columna 4</div>
+                <div class="col bg-success text-white p-3">Columna 5</div>
+                <div class="col bg-danger text-white p-3">Columna 6</div>
+            </div>
+        </div>
+
+        <br>
+        <button class="btn btn-primary">Primario</button>
+        <button class="btn btn-success">Éxito</button>
+        <button class="btn btn-danger">Peligro</button>
+
+        <br><br>
+
+        <h2>Card básica</h2>
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <h5 class="card-title">Título de la card</h5>
+                <p class="card-text">Para construir el contenido de una card, debes agrupar información semánticamente relacionada como texto, imágenes y botones en una sola unidad visual. Un ejemplo común incluye un título, una descripción o texto descriptivo, una imagen relevante y uno o más botones de acción (como un enlace o un botón para añadir al carrito). La clave es mantener el contenido limitado y usar una jerarquía visual clara para que sea fácil de escanear y comprender. </p>
+                <a href="#" class="btn btn-primary">Ver más</a>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="alert alert-warning" role="alert">
+            ¡Cuidado! Esto es una alerta amarilla.
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
